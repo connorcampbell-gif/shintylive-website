@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShintyLive — Real-Time Shinty Companion</title>
+    <meta
+      name="description"
+      content="ShintyLive keeps supporters close to the action with live scores, smart match alerts, and rich club storytelling."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <nav class="nav">
+        <div class="logo">
+          <span class="logo__mark">⯀</span>
+          <span class="logo__text">ShintyLive</span>
+        </div>
+        <ul class="nav__links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#live">Live Mode</a></li>
+          <li><a href="#stories">Stories</a></li>
+          <li><a href="#plans">Plans</a></li>
+        </ul>
+        <a class="btn btn--ghost" href="#cta">Get the App</a>
+      </nav>
+
+      <div class="hero__content">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Made for the Shinty community</p>
+          <h1>Bring every clash to fans in real time.</h1>
+          <p>
+            ShintyLive delivers official scoring, immersive match stories, and
+            smart context for historic rivalries. Perfect for clubs, media, and
+            fans who refuse to miss a swing.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#cta">Request Early Access</a>
+            <button class="btn btn--ghost" data-scroll="#live">
+              Watch Live Demo
+            </button>
+          </div>
+          <div class="hero__meta">
+            <span>Live updates every 15 seconds</span>
+            <span>Trusted by 18+ Highland clubs</span>
+          </div>
+        </div>
+        <div class="hero__panel">
+          <div class="scorecard">
+            <div class="scorecard__header">
+              <span>Live Now</span>
+              <span class="badge">Premiership</span>
+            </div>
+              <div class="scorecard__teams">
+                <div>
+                  <p id="homeTeam">Newtonmore</p>
+                  <strong id="homeScore">2</strong>
+                </div>
+                <div>
+                  <p id="awayTeam">Kingussie</p>
+                  <strong id="awayScore">1</strong>
+                </div>
+              </div>
+            <div class="scorecard__status">
+              <span id="matchMinute">52’</span>
+              <span>Second Half</span>
+            </div>
+            <div class="scorecard__bottom">
+              <p id="heroMoment">“MacPherson rockets one from 30 yards!”</p>
+              <button class="btn btn--primary btn--small" data-scroll="#live">
+                Open Match Centre
+              </button>
+            </div>
+          </div>
+          <div class="insight">
+            <p>Insight Drop</p>
+            <h3>Momentum shift detected</h3>
+            <p>
+              ShintyLive’s engine highlights swings so coaches and fans react
+              faster.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="metrics">
+        <article>
+          <h2>18</h2>
+          <p>Active clubs streaming data weekly</p>
+        </article>
+        <article>
+          <h2>35k+</h2>
+          <p>Push alerts delivered every month</p>
+        </article>
+        <article>
+          <h2>99.95%</h2>
+          <p>Uptime across national match days</p>
+        </article>
+      </section>
+
+      <section class="features" id="features">
+        <div class="section__header">
+          <p class="eyebrow">Feature suite</p>
+          <h2>The connected shinty platform</h2>
+          <p>
+            Everything from live scoring to fan-ready storytelling in one
+            unified workflow.
+          </p>
+        </div>
+        <div class="features__grid">
+          <article>
+            <h3>Instant Match Control</h3>
+            <p>
+              Record goals, cards, subs, and injury time from a single sideline
+              console. Data syncs to every device in seconds.
+            </p>
+            <ul>
+              <li>Offline-ready input</li>
+              <li>Automatic stoppage time</li>
+              <li>Bench-role permissions</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Smart Alerts</h3>
+            <p>
+              Geo-aware push notifications adapt to supporter preferences—no
+              more spam, just vital plays.
+            </p>
+            <ul>
+              <li>Personalised rival tracking</li>
+              <li>Attendance reminders</li>
+              <li>Audio goal stings</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Story Builder</h3>
+            <p>
+              Pair live data with imagery, commentary, and stats to publish
+              match wraps minutes after full-time.
+            </p>
+            <ul>
+              <li>Reusable layout blocks</li>
+              <li>Auto pull player bios</li>
+              <li>Accessibility checked</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="live" id="live">
+        <div class="section__header">
+          <p class="eyebrow">Field-tested</p>
+          <h2>Live match centre snapshot</h2>
+          <p>
+            Rotate through fixtures to preview what supporters see mid-match.
+          </p>
+        </div>
+        <div class="live__grid">
+          <div class="live__board">
+            <div class="live__board-header">
+              <span id="fixtureName">Caberfeidh vs Lovat</span>
+              <span id="fixtureStage">Premiership · 1st Half</span>
+            </div>
+            <div class="live__score">
+              <div>
+                <p id="fixtureHome">Caberfeidh</p>
+                <strong id="fixtureHomeScore">1</strong>
+              </div>
+              <div>
+                <p id="fixtureAway">Lovat</p>
+                <strong id="fixtureAwayScore">0</strong>
+              </div>
+            </div>
+            <p class="live__moment" id="fixtureMoment">
+              “Grant drives low past the keeper.”
+            </p>
+            <div class="live__timeline" id="fixtureTimeline"></div>
+            <button class="btn btn--primary btn--small" id="nextFixture">
+              Next Fixture
+            </button>
+          </div>
+          <div class="live__highlight">
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              poster="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=60"
+            >
+              <source
+                src="https://player.vimeo.com/external/330930384.sd.mp4?s=8d4d4b9f66216c0daac82466e0e5c5e8b87f53b8&profile_id=164&oauth2_token_id=57447761"
+                type="video/mp4"
+              />
+            </video>
+            <div class="live__highlight-copy">
+              <h3>Broadcast-ready storytelling</h3>
+              <p>
+                Layer HD clips with live captions and stats overlays with zero
+                editing software.
+              </p>
+              <p class="live__note">All footage rights remain with your club.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stories" id="stories">
+        <div class="section__header">
+          <p class="eyebrow">Club voices</p>
+          <h2>Built with Highland communities</h2>
+        </div>
+        <div class="stories__carousel">
+          <article class="story is-active">
+            <p>
+              “We used to stitch together WhatsApp updates. Now supporters in
+              Canada react in sync with the whistle.”
+            </p>
+            <h4>Fiona MacDonald</h4>
+            <span>Fort William Shinty Club</span>
+          </article>
+          <article class="story">
+            <p>
+              “The alert engine sold out hospitality for our derby. ShintyLive
+              speaks the culture.”
+            </p>
+            <h4>Jamie Fraser</h4>
+            <span>Kingussie Camanachd</span>
+          </article>
+          <article class="story">
+            <p>
+              “Story Builder let us publish finals coverage before the trophy
+              photos were dry.”
+            </p>
+            <h4>Màiri Stewart</h4>
+            <span>Newtonmore Ladies</span>
+          </article>
+        </div>
+        <div class="stories__dots">
+          <button class="dot is-active" aria-label="Story 1"></button>
+          <button class="dot" aria-label="Story 2"></button>
+          <button class="dot" aria-label="Story 3"></button>
+        </div>
+      </section>
+
+      <section class="plans" id="plans">
+        <div class="section__header">
+          <p class="eyebrow">Flexible tiers</p>
+          <h2>Scale from village club to national stream</h2>
+        </div>
+        <div class="plans__grid">
+          <article>
+            <p class="plan__label">Local Club</p>
+            <h3>£49<span>/month</span></h3>
+            <ul>
+              <li>Live scoring console</li>
+              <li>Unlimited push alerts</li>
+              <li>Basic story layouts</li>
+            </ul>
+            <button class="btn btn--ghost">Talk to us</button>
+          </article>
+          <article class="plan--featured">
+            <p class="plan__label">Match Day Suite</p>
+            <h3>£129<span>/month</span></h3>
+            <ul>
+              <li>Advanced analytics pack</li>
+              <li>Broadcast overlays</li>
+              <li>Priority live ops</li>
+            </ul>
+            <button class="btn btn--primary">Book a Demo</button>
+          </article>
+          <article>
+            <p class="plan__label">Federation</p>
+            <h3>Custom</h3>
+            <ul>
+              <li>Multi-venue control room</li>
+              <li>REST + webhook access</li>
+              <li>Dedicated success lead</li>
+            </ul>
+            <button class="btn btn--ghost">Schedule call</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta" id="cta">
+        <div class="cta__content">
+          <p class="eyebrow">Ready for the 2025 season</p>
+          <h2>Put ShintyLive on your touchline</h2>
+          <p>
+            Launching in rolling waves. Share your club details and we’ll set up
+            a tailored onboarding session.
+          </p>
+        </div>
+        <form class="cta__form">
+          <label>
+            Club or organisation
+            <input type="text" placeholder="Newtonmore Camanachd" required />
+          </label>
+          <label>
+            Email address
+            <input type="email" placeholder="you@club.co.uk" required />
+          </label>
+          <label>
+            What excites you most?
+            <select>
+              <option>Live scoring + data</option>
+              <option>Fan engagement</option>
+              <option>Media storytelling</option>
+              <option>Commercial growth</option>
+            </select>
+          </label>
+          <button class="btn btn--primary" type="submit">
+            Request Access
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> ShintyLive · Built near the Glen.</p>
+      <div class="footer__links">
+        <a href="#features">Product</a>
+        <a href="#plans">Pricing</a>
+        <a href="#cta">Contact</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
